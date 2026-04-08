@@ -2,6 +2,8 @@
 
 <p align="center"><img src="docs/example.png"></p>
 
+基于 [tunazzz/hidemyemail-generator](https://github.com/rtunazzz/hidemyemail-generator) 改造。
+
 ## 说明
 
 你需要有一个iCloud+订阅才能生成iCloud电子邮件！！！
