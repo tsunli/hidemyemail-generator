@@ -8,3 +8,9 @@ headers.txt
 **/.DS_Store
 *.spec
 .codex
+.omx/
+.apple-profile/
+h*.txt
+accounts.txt
+.omc/
+.claude/
